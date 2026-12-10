@@ -1,0 +1,20 @@
+[project]
+name = "manteq"
+version = "0.1.0"
+description = "Official server-side Python SDK for Manteq payments, subscriptions, entitlements and licenses."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Wareed", email = "support@wareed.io" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://manteq.wareed.io"
+Documentation = "https://manteq.wareed.io/docs/cli-sdks"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["manteq*"]
